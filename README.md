@@ -51,10 +51,10 @@
 ### 🌟 **Tutorials**
 | Tutorials | Description  |
 |---------|-------------|
-| [Learn Python](https://gauravdixit011.github.io/LearnPython/) | Python Tutorials   |
-| [Learn NumPy](https://gauravdixit011.github.io/LearnNumPy/) | NumPy Tutorials   |
-| [Learn Pandas](https://gauravdixit011.github.io/LearnPandas/) | Pandas Tutorials   |
-| [Learn Java](https://gauravdixit011.github.io/LearnJava/) | Java Tutorials   |
+| [Learn Python](https://gauravdixit011.github.io/LearnPython/) | Python Tutorial   |
+| [Learn NumPy](https://gauravdixit011.github.io/LearnNumPy/) | NumPy Tutorial   |
+| [Learn Pandas](https://gauravdixit011.github.io/LearnPandas/) | Pandas Tutorial   |
+| [Learn Java](https://gauravdixit011.github.io/LearnJava/) | Java Tutorial   |
 ---
 ### 📫 **Connect With Me**
 <p align="center">
