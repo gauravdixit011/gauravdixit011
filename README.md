@@ -48,7 +48,14 @@
 |---------|-------------|------|
 | [📖 Classic Chess Game](https://gauravdixit011.github.io/Classic-Chess-Game/) | Two Player Chess Game  | HTML + CSS + JS |
 ---
-
+### 🌟 **Tutorials**
+| Tutorials | Description  |
+|---------|-------------|
+| [Learn Python](https://gauravdixit011.github.io/LearnPython/) | Python Tutorials   |
+| [Learn NumPy](https://gauravdixit011.github.io/LearnNumPy/) | NumPy Tutorials   |
+| [Learn Pandas](https://gauravdixit011.github.io/LearnPandas/) | Pandas Tutorials   |
+| [Learn Java](https://gauravdixit011.github.io/LearnJava/) | Java Tutorials   |
+---
 ### 📫 **Connect With Me**
 <p align="center">
   <a href="https://linkedin.com/in/gauravdixit11/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
